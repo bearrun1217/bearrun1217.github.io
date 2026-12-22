@@ -225,6 +225,27 @@ h2 .g{color:var(--gold)}
 .cta .btn{margin:6px 5px}
 footer{border-top:1px solid rgba(255,255,255,.12);padding:26px 18px 40px;text-align:center;color:#8fa0cc;font-size:13px}
 footer .serif{color:var(--mut);font-weight:700;font-size:15px;margin-bottom:6px}
+
+/* swing animation strip */
+.swing-strip{max-width:980px;margin:0 auto;padding:26px 18px 2px;text-align:center}
+.swing-strip figure{display:inline-block;background:#0d1b3e;border:2px solid var(--line);border-radius:18px;padding:10px 14px 6px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.swing-strip img{width:min(320px,78vw);height:auto;border-radius:12px}
+.swing-strip figcaption{font-weight:900;color:var(--gold2);letter-spacing:.08em;padding:8px 0 6px;font-size:15px}
+.swing-strip p{color:var(--mut);font-size:14px;margin-top:10px}
+/* floating play button (mobile) */
+.float-play{display:none}
+@media(max-width:760px){
+  .float-play{display:block;position:fixed;left:14px;right:14px;bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:60;
+    background:linear-gradient(180deg,#ffb62e,#f08c00);color:#4a2400;font-weight:900;font-size:18px;text-align:center;
+    text-decoration:none;padding:15px 20px;border-radius:999px;border:3px solid #ffe9a8;
+    box-shadow:0 6px 0 #9c5a00,0 14px 30px rgba(0,0,0,.5)}
+  body{padding-bottom:96px}
+}
+/* footer social links */
+.social-links{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+.social-links a{text-decoration:none;font-weight:800;font-size:14px;color:var(--gold2);
+  border:1.5px solid var(--line);border-radius:999px;padding:8px 18px;background:rgba(255,255,255,.04)}
+.social-links a:hover{background:rgba(255,255,255,.12);color:#fff}
 </style>
 </head>
 <body>
@@ -252,6 +273,15 @@ footer .serif{color:var(--mut);font-weight:700;font-size:15px;margin-bottom:6px}
     <div class="note">免下載・免註冊・無儲值・打開瀏覽器就能玩，進度自動保存在<span class="nb">你的裝置</span></div>
   </div>
 </header>
+
+<div class="swing-strip">
+  <figure>
+    <img src="swing-guanyu.gif" width="380" height="330" loading="lazy" alt="關羽揮棒動畫：蓄力、揮棒、收棒">
+    <figcaption>⚾ 關羽揮棒・武聖上場打擊</figcaption>
+  </figure>
+  <p>120 位武將各有揮棒與投球動作，技能發動還有角落特寫與播報語音。</p>
+</div>
+
 
 <section id="prereg">
   <div class="campaign">
@@ -473,6 +503,11 @@ https://bearrun1217.github.io/game/
   <div>一款三國武將 × 棒球的掛機養成遊戲・體驗版開放中，正式版籌備中</div>
   <div>開發與營運：熊熊跑跑跑互動娛樂</div>
   <div>聯絡信箱：<a href="mailto:bearrun1217@gmail.com">bearrun1217@gmail.com</a></div>
+  <div class="social-links">
+    <a href="https://www.facebook.com/profile.php?id=61597627565140" target="_blank" rel="noopener noreferrer">Facebook 粉專「熊熊跑跑跑」</a>
+    <a href="https://forum.gamer.com.tw/C.php?bsn=60320&amp;snA=7152&amp;tnum=1" target="_blank" rel="noopener noreferrer">巴哈姆特討論串</a>
+    <a href="https://bearrun1217.itch.io/san-guo-baseball" target="_blank" rel="noopener noreferrer">itch.io 遊戲頁</a>
+  </div>
   <div>© 2026 熊熊跑跑跑互動娛樂 版權所有</div>
 </footer>
 
@@ -498,5 +533,6 @@ https://bearrun1217.github.io/game/
   });}
 })();
 </script>
+<a class="float-play" href="https://bearrun1217.github.io/game/" target="_blank" rel="noopener noreferrer">⚾ 立即試玩・免費開打</a>
 </body>
 </html>
